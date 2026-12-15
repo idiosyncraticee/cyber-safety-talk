@@ -1,6 +1,6 @@
 # Slides: Stay safe from scams
 
-The 30-slide, 16:9 widescreen deck actually used for the talk:
+The 29-slide, 16:9 widescreen deck actually used for the talk:
 
 - **Open and edit (speaker notes included):** [scam-safety-slides.pptx](scam-safety-slides.pptx)
 - **Present or print without PowerPoint/Slides:** [scam-safety-slides.pdf](scam-safety-slides.pdf)
@@ -8,15 +8,15 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 ## Deck structure
 
-- **Slides 1 to 20 (30-minute talk + closing):** Title slide, Section 1 (6 most common scams and warning signs, Slides 2–9), Section 2 (3 rules for every day, Slides 10–11), Section 3 (6 free setup steps, Slides 12–18), Act Today summary (`833-372-8311`, Slide 19), and Thank You closing slide (Slide 20).
-- **Slides 21 to 30 (Q&A backup examples):** Quick-jump directory (Slide 21) plus one visual example slide for each of 9 common scams (Slides 22–30), including `Pig Butchering", fake tech support, bank spoofing, romance, package/toll links, copied-voice crisis, Venmo/Zelle "send it back", fake `$499` renewal invoices, and fake sweepstakes.
+- **Slides 1 to 19 (30-minute talk + closing):** Title slide, Section 1 (6 most common scams and warning signs, Slides 2–8), Section 2 (3 rules for every day, Slides 9–10), Section 3 (6 free setup steps, Slides 11–17), Act Today summary (`833-372-8311`, Slide 18), and Thank You closing slide (Slide 19).
+- **Slides 20 to 29 (Q&A backup examples):** Quick-jump directory (Slide 20) plus one visual example slide for each of 9 common scams (Slides 21–29), including `"Pig Butchering"`, fake tech support, bank spoofing, romance, package/toll links, copied-voice crisis, Venmo/Zelle "send it back", fake `$499` renewal invoices, and fake sweepstakes.
 
 ## Design & wording rules kept in this deck
 
 - **Large print & high contrast:** Atkinson Hyperlegible throughout, navy `#142347`, cream `#FAF7F0`, pale blue `#E9EFF7`, crimson `#961E23`, and muted gold `#D4A559` accents.
 - **Plain words over technical jargon:** Say `two-step sign-in` (not `2FA`/`MFA`), `code sent by text message` (not `OTP`), `number lock` (not `SIM swap`), `a computer made this` (not `deepfake`/`voice clone`), and avoid blaming tone.
 - **Safe fictional examples only:** All phone numbers (`800-555-0199`, `800-555-0184`, `555-0142`), text codes (`482913`), and links (`parcel-help.top/u8k2`, `toll-pay.example/9x`) shown in mockups are fictional.
-- **Presenter media placeholders:** Slides 7, 8, and 9 contain empty dashed placeholders for each presenter to insert their own computer-made photo, video, and audio voice clip. None is stored in this repository.
+- **Presenter media placeholders:** Slides 7 and 8 contain empty dashed placeholders for each presenter to insert their own computer-made photo/video and audio voice clip. None is stored in this repository.
 
 ---
 
@@ -43,7 +43,7 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 **On screen:**
 
-- 2 / 20
+- 2 / 19
 - SECTION 1 OF 3
 - Scams to watch out for.
 - The 6 most common scams, and the warning signs that give them away.
@@ -58,7 +58,7 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 **On screen:**
 
-- 3 / 20
+- 3 / 19
 - SECTION 1  |  FBI & FTC DATA
 - The 6 most common scams:
 - 01
@@ -90,7 +90,7 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 **On screen:**
 
-- 4 / 20
+- 4 / 19
 - SECTION 1: PAYMENTS
 - 01
 - Gift cards
@@ -117,7 +117,7 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 **On screen:**
 
-- 5 / 20
+- 5 / 19
 - SECTION 1  |  WARNING SIGNS
 - Real help never rushes you or asks for a secret.
 - URGENCY
@@ -138,7 +138,7 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 **On screen:**
 
-- 6 / 20
+- 6 / 19
 - SECTION 1  |  TEXTS & POP-UPS
 - Don't click links in texts or emails.
 - Text Message
@@ -152,53 +152,35 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Texts about a package or toll want you to tap a link. Don't tap it. Delete the text. If a computer warning says you have a virus and to call a number, don't call. Turn your computer off and on again. Never let a caller control your computer."
 
-### Slide 7: Fake photo example
+### Slide 7: Fake photo or video example
 
-**Visual:** Split layout: warning text and secret-word callout on cream left; dashed red placeholder box (`FAKE PHOTO EXAMPLE`) on right for presenter's own computer-made photo.
+**Visual:** Split layout: warning text and secret-word callout on cream left; dashed red placeholder box (`PHOTO OR VIDEO DEMO`) on right for presenter's own computer-made photo or short video clip.
 
 **On screen:**
 
-- 7 / 20
+- 7 / 19
 - SECTION 1  |  REAL EXAMPLE
 - A photo or a video can be fake.
-- FAKE PHOTO EXAMPLE
-- Insert a computer-made photo of yourself here.
-- A computer made this photo from one public picture of me online.
+- PHOTO OR VIDEO DEMO
+- Insert a computer-made photo or video of yourself here.
+- A computer can make a fake photo or video from one public picture of you online.
 - [Made from one public photo online]
 - Ask for your family's secret word. Hang up. Call them back.
 - Not real. Made by a computer.
 
 **Speaker notes:**
 
-> Say: "Look closely at this picture. It looks real, down to the lighting and shadows. It is not real. A computer made it from one public picture of me online. A scary photo or video does not prove anything. Ask for your family's secret word. Hang up and call them back on the number you already have."
+> Say: "Look closely at this example. It looks real, down to the lighting and shadows. It is not real. A computer made it from one public picture online. A scary photo or video does not prove anything. Ask for your family's secret word. Hang up and call them back on the number you already have."
+>
+> Demo: [Presenter inserts their own computer-made photo or short video clip made from a public photo, and states before and after showing it that a computer made it.]
 
-### Slide 8: Fake video example
-
-**Visual:** Split layout: warning text and secret-word callout on cream left; dashed red placeholder box (`FAKE VIDEO EXAMPLE`) on right for presenter's own computer-made video clip.
-
-**On screen:**
-
-- 8 / 20
-- SECTION 1  |  REAL EXAMPLE
-- A video can be fake.
-- FAKE VIDEO EXAMPLE
-- Insert a computer-made video clip of yourself here.
-- A computer can turn one public photo into a realistic video.
-- [Each presenter makes their own short clip]
-- Ask for your family's secret word. Hang up. Call them back.
-- Not real. Made by a computer.
-
-**Speaker notes:**
-
-> Say: "Computers can also turn a single photo into a moving video. Each presenter should make their own short clip using their own likeness, or someone who gave permission, and say before and after playing it that a computer made it."
-
-### Slide 9: Fake hostage call and live audio demo
+### Slide 8: Fake hostage call and live audio demo
 
 **Visual:** Dark navy overlay card describing fake kidnapping call script on left; dashed red placeholder box (`LIVE AUDIO DEMO`) on right for presenter's computer-made voice clip.
 
 **On screen:**
 
-- 9 / 20
+- 8 / 19
 - SECTION 1  |  FAKE HOSTAGE CALL
 - Fake kidnapping calls use a copied family voice.
 - LIVE AUDIO DEMO
@@ -216,13 +198,13 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 >
 > Say after: "That was not a person. If you ever get a call like that, ask for your family's secret word. Then hang up immediately and call your child or grandchild back on the phone number you already have. Never pay a stranger on the phone."
 
-### Slide 10: Section 2 of 3: Three rules for every day
+### Slide 9: Section 2 of 3: Three rules for every day
 
 **Visual:** Dark navy section opener panel with gold left accent bar.
 
 **On screen:**
 
-- 10 / 20
+- 9 / 19
 - SECTION 2 OF 3
 - Three rules for every day.
 - Keep these on the front of your sheet. Use them on every call, text, or email.
@@ -231,14 +213,14 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Now Section 2: three simple rules for every day. They sit right at the top of the front of your sheet."
 
-### Slide 11: Three rules to use every time
+### Slide 10: Three rules to use every time
 
 **Visual:** Two numbered cards on cream (`01` Don't answer unknown numbers / never engage, `02` Never share passwords or codes) plus crimson `03` bottom callout band (hang up, call back of bank card or go in person).
 
 **On screen:**
 
 - SECTION 2  |  THREE DAILY RULES
-- 11 / 20
+- 10 / 19
 - Three rules to use every time:
 - 01
 - Don't answer numbers you don't know. Let them go to voicemail. Never engage with scammers.
@@ -251,13 +233,13 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Rule 1 is non-initiation: do not answer the phone for numbers you do not know. Let unknown callers go to voicemail, and never argue or engage with scammers. Rule 2: never tell anyone a password or a code that came by text message. Rule 3: if you did not start the call and they ask for money or information, hang up and call the back of your bank card, or go to your bank in person."
 
-### Slide 12: Section 3 of 3: Six things to set up once
+### Slide 11: Section 3 of 3: Six things to set up once
 
 **Visual:** Dark navy section opener panel with gold left accent bar.
 
 **On screen:**
 
-- 13 / 20
+- 11 / 19
 - SECTION 3 OF 3
 - Six things to set up once.
 - All 6 steps are free. Do these once, with family if you like.
@@ -266,13 +248,13 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Now Section 3: six things to set up once. All six steps are completely free. You can turn these on with a family member after today, and they are on the back of your sheet in order from 1 to 6."
 
-### Slide 13: Step 1 of 6: Turn on automatic updates
+### Slide 12: Step 1 of 6: Turn on automatic updates
 
 **Visual:** Cream layout with four rounded step pills (`Settings > General > Software Update > Automatic Updates`) and footer note for other phones, tablets, and computers.
 
 **On screen:**
 
-- 14 / 20
+- 12 / 19
 - SECTION 3  |  STEP 1 OF 6
 - Turn on automatic updates.
 - Say yes when your phone or computer asks to update.
@@ -290,13 +272,13 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Now turn to the checklist on the back of your sheet. Step 1: automatic updates fix weaknesses criminals know how to use. On an iPhone, go to Settings, General, Software Update, Automatic Updates. On any other device, open Settings and search for update. Never update from a pop-up on a website."
 
-### Slide 14: Step 2 of 6: Separate email and bank passwords
+### Slide 13: Step 2 of 6: Separate email and bank passwords
 
 **Visual:** Split layout: password rules and home notebook reminder on cream left; illustrated closed navy notebook on right with dark navy/gold bottom tip box (`Use 3 or 4 random words, plus a capital, number, or symbol.`).
 
 **On screen:**
 
-- 15 / 20
+- 13 / 19
 - SECTION 3  |  STEP 2 OF 6
 - Email and bank: each its own password.
 - Your email can reset all your other passwords, so it matters most.
@@ -309,13 +291,13 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Step 2: your email can reset every other password, including your bank. Give your email and your bank each their own separate password. Using three or four random words, plus a capital letter, a number, and punctuation when a site asks, is strong and much easier to remember than random jumbled letters. For example, something like Teapot-River-Ladder7! Writing them in a notebook at home is fine, and sharing them with a trusted child or family member in person, or by calling them yourself on the phone, is fine too. Just never send a password digitally by email or text message, and never tell one to anyone who calls you."
 
-### Slide 15: Step 3 of 6: Turn on two-step sign-in
+### Slide 14: Step 3 of 6: Turn on two-step sign-in
 
 **Visual:** Split layout: two-step sign-in rules (`Focus on: your phone, bank, email (like Gmail), and Facebook.`) on cream left; smartphone mockup on right showing fictional code `482913`.
 
 **On screen:**
 
-- 16 / 20
+- 14 / 19
 - SECTION 3  |  STEP 3 OF 6
 - Turn on two-step sign-in.
 - Text Message
@@ -331,13 +313,13 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 >
 > Ask: "Who here has two-step sign-in turned on for Gmail or email?"
 
-### Slide 16: Step 4 of 6: Cell company number lock and PIN
+### Slide 15: Step 4 of 6: Cell company number lock and PIN
 
 **Visual:** Cream top header over pale-blue carrier band with three white cards (`Verizon`, `T-Mobile`, `AT&T`) showing the exact free lock names.
 
 **On screen:**
 
-- 17 / 20
+- 15 / 19
 - SECTION 3  |  STEP 4 OF 6
 - Ask your cell company for number lock and a PIN.
 - Stops someone from stealing your phone number. All are free.
@@ -346,13 +328,13 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Step 4: ask your cell phone company for number lock and an account PIN so criminals cannot move your number to their phone. It is free at Verizon, T-Mobile, AT&T, as well as Consumer Cellular, Mint, Cricket, and TracFone. If your phone suddenly loses service when you changed nothing, call from another phone right away."
 
-### Slide 17: Step 5 of 6: Freeze your credit reports
+### Slide 16: Step 5 of 6: Freeze your credit reports
 
 **Visual:** Cream top header over pale-blue band with three white cards (`Equifax`, `Experian`, `TransUnion`) showing each official credit-freeze website URL and phone number.
 
 **On screen:**
 
-- 18 / 20
+- 16 / 19
 - SECTION 3  |  STEP 5 OF 6
 - Freeze your credit reports.
 - Free by federal law. Stops criminals from opening new accounts in your name.
@@ -371,13 +353,13 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Step 5: freeze your credit reports at Equifax, Experian, and TransUnion. Federal law makes this free. Going to the websites shown on screen is free and much faster and easier than using the automated phone lines, and a family member can help you set up each login. It stops criminals from opening loans or cards in your name, and it does not affect your current cards, Medicare, or Social Security."
 
-### Slide 18: Step 6 of 6: Add a safety net at your bank
+### Slide 17: Step 6 of 6: Add a safety net at your bank
 
 **Visual:** Split layout: three numbered steps (`01 Turn on account alerts`, `02 Add a Trusted Contact`, `03 Pause before big changes`) paired with plain explanation.
 
 **On screen:**
 
-- 19 / 20
+- 17 / 19
 - SECTION 3  |  STEP 6 OF 6
 - Add a safety net at your bank.
 - 01
@@ -391,13 +373,13 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Step 6: ask your bank for alerts whenever money leaves your account, and ask to add a Trusted Contact whom the bank can call if something looks wrong. That person cannot touch your money."
 
-### Slide 19: Act today: If you think you were tricked
+### Slide 18: Act today: If you think you were tricked
 
 **Visual:** Split layout: steps `1–3` (`Hang up.`, `Call or visit your bank.`, `Call the person on your sheet.`) on cream left; crimson right panel highlighting `STEP 4`, Elder Fraud Hotline `833-372-8311`, hours, and fill-in prompt.
 
 **On screen:**
 
-- 20 / 20
+- 18 / 19
 - ACT TODAY
 - If you think you were tricked:
 - STEP 4
@@ -419,19 +401,19 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 >
 > Do: have the whole room say the three rules together.
 >
-> Second half: 15 minutes questions, 10 minutes live settings on my phone, 5 minutes to fill in the 2 lines on the front of your sheet while Slide 19 stays on screen.
+> Second half: 15 minutes questions, 10 minutes live settings on my phone, 5 minutes to fill in the 2 lines on the front of your sheet while Slide 18 stays on screen.
 
-### Slide 20: Thank you / Closing
+### Slide 19: Thank you / Closing
 
-**Visual:** Full-slide closing illustration ("Thank you / Operation Scam Stop"). Presenters who want Slide 19 ("Act today") to stay on screen during Q&A can leave Slide 19 up instead of advancing here.
+**Visual:** Full-slide closing illustration ("Thank you / Operation Scam Stop"). Presenters who want Slide 18 ("Act today") to stay on screen during Q&A can leave Slide 18 up instead of advancing here.
 
 **On screen:** Full-slide illustration only.
 
-**Speaker notes:** *(Optional closing slide; leave Slide 19 up if you want the hotline number visible during Q&A.)*
+**Speaker notes:** *(Optional closing slide; leave Slide 18 up if you want the hotline number visible during Q&A.)*
 
-### Slide 21: Backup Directory: Examples of 9 common scams
+### Slide 20: Backup Directory: Examples of 9 common scams
 
-**Visual:** Dark navy 3x3 card directory mapping Scams `01` to `09` to Slides `22`–`30`.
+**Visual:** Dark navy 3x3 card directory mapping Scams `01` to `09` to Slides `21`–`29`.
 
 **On screen:**
 
@@ -439,11 +421,11 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 - BACKUP SLIDES
 - Examples of 9 common scams:
 - 01
-- SLIDE 22
+- SLIDE 21
 - 02
-- SLIDE 23
+- SLIDE 22
 - 03
-- SLIDE 24
+- SLIDE 23
 - Fake investments
 - Fake tech support
 - Government or bank
@@ -451,11 +433,11 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 - Virus pop-up & alarm
 - Fake Caller ID call
 - 04
-- SLIDE 25
+- SLIDE 24
 - 05
-- SLIDE 26
+- SLIDE 25
 - 06
-- SLIDE 27
+- SLIDE 26
 - Fake online romance
 - Fake delivery texts
 - Fake family crisis
@@ -463,11 +445,11 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 - Package & toll links
 - Copied voice & cash
 - 07
-- SLIDE 28
+- SLIDE 27
 - 08
-- SLIDE 29
+- SLIDE 28
 - 09
-- SLIDE 30
+- SLIDE 29
 - "Send it back" pay
 - Fake renewal invoice
 - Fake prize or lottery
@@ -477,9 +459,9 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 **Speaker notes:**
 
-> Backup directory for Q&A: jump straight to Slide 22 for Fake investments (Pig Butchering), Slide 23 for Fake tech support, Slide 24 for Government or bank calls, Slide 25 for Fake online romance, Slide 26 for Fake delivery or toll texts, Slide 27 for Fake family crisis, Slide 28 for Accidental Venmo/PayPal/check payments ('Send it back'), Slide 29 for Fake renewal invoice emails, or Slide 30 for Fake prize or sweepstakes.
+> Backup directory for Q&A: jump straight to Slide 21 for Fake investments (Pig Butchering), Slide 22 for Fake tech support, Slide 23 for Government or bank calls, Slide 24 for Fake online romance, Slide 25 for Fake delivery or toll texts, Slide 26 for Fake family crisis, Slide 27 for Accidental Venmo/PayPal/check payments ('Send it back'), Slide 28 for Fake renewal invoice emails, or Slide 29 for Fake prize or sweepstakes.
 
-### Slide 22: Backup 1 of 9 (Scam #01): Fake investments ("Pig Butchering")
+### Slide 21: Backup 1 of 9 (Scam #01): Fake investments ("Pig Butchering")
 
 **Visual:** Split backup card (`HOW IT STARTS`, `THE TRAP`, `WHAT TO DO`) paired with smartphone wrong-number chat and fake green profit screen (`Balance: $12,480`, cannot withdraw).
 
@@ -507,7 +489,7 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "People call this pig butchering because scammers spend weeks fattening up your trust with friendly messages before they try to take your savings. It starts with a polite wrong-number text. Later they show a fake app full of made-up profits. You can put money in, but when you try to take it out they demand tax or fee payments and keep everything. Delete wrong-number texts right away."
 
-### Slide 23: Backup 2 of 9 (Scam #02): Fake tech support pop-ups
+### Slide 22: Backup 2 of 9 (Scam #02): Fake tech support pop-ups
 
 **Visual:** Split backup card paired with fake `! CRITICAL VIRUS ALERT !` browser pop-up showing fictional support number `800-555-0199`.
 
@@ -533,7 +515,7 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "This is what fake tech support looks like on a computer or iPad. A website fills your screen with a fake virus warning and plays a loud alarm so you panic. No real computer company works this way. Never call that phone number and never let anyone connect to your computer. Hold the power button to turn the computer off and on again, and the warning disappears."
 
-### Slide 24: Backup 3 of 9 (Scam #03): Fake bank or government call
+### Slide 23: Backup 3 of 9 (Scam #03): Fake bank or government call
 
 **Visual:** Split backup card paired with dark incoming call mockup (`FIRST BANK FRAUD`, fictional `555-0142 | Local`), `CALLER ID CAN BE FAKED` badge, and `HANG UP` button.
 
@@ -560,7 +542,7 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Scammers can make your phone screen show your real bank name or a local number. That is called spoofing. If they claim your account is in danger and ask for a code or tell you to move money to protect it, it is always a scam. Hang up and call the phone number printed on the back of your bank card, or drive to your bank branch in person."
 
-### Slide 25: Backup 4 of 9 (Scam #04): Fake online romance
+### Slide 24: Backup 4 of 9 (Scam #04): Fake online romance
 
 **Visual:** Split backup card paired with smartphone chat mockup (`David M. | Overseas`, `NEVER MET IN PERSON`) escalating weeks later to an airport wire request.
 
@@ -586,7 +568,7 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Romance scammers are patient. They write sweet messages every day for weeks or months, often claiming to work overseas or in the military so they cannot meet in person. Then a sudden emergency happens and they ask for money and secrecy. Never send money, gift cards, or crypto to someone you have never met in person, and talk it over with your family or trusted friend."
 
-### Slide 26: Backup 5 of 9 (Scam #05): Fake delivery or toll texts
+### Slide 25: Backup 5 of 9 (Scam #05): Fake delivery or toll texts
 
 **Visual:** Split backup card paired with smartphone SMS mockup showing fictional package (`parcel-help.top/u8k2`) and unpaid toll (`toll-pay.example/9x`) links.
 
@@ -611,7 +593,7 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Almost everyone gets these texts about a stuck package or a small unpaid toll. Notice the weird web address like parcel-help dot top or toll-pay dot example. They pick a tiny fee like two or four dollars so you will type your credit card number without thinking. Never tap links in unexpected texts. Just delete the message."
 
-### Slide 27: Backup 6 of 9 (Scam #06): Fake family emergency
+### Slide 26: Backup 6 of 9 (Scam #06): Fake family emergency
 
 **Visual:** Split backup card paired with dark copied-voice call mockup (soundwave bars, grandchild plea, and `$5,000` cash bail-officer demand).
 
@@ -635,7 +617,7 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Here is how the fake family emergency call plays out. First you hear a panicked voice that sounds just like your grandchild or child begging you not to tell their parents. Then a second person gets on the phone pretending to be a lawyer or police officer demanding cash or wires right now. Ask for your family secret word. Even if they give an excuse, hang up and call your family member directly on the phone number you already saved."
 
-### Slide 28: Backup 7 of 9 (Scam #07): Accidental payment ("Send it back")
+### Slide 27: Backup 7 of 9 (Scam #07): Accidental payment ("Send it back")
 
 **Visual:** Split backup card paired with smartphone payment-app mockup (`+$500.00 Received` from unknown sender asking to send it back).
 
@@ -662,7 +644,7 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Here is the Venmo, PayPal, Zelle, or check send-it-back trick. A stranger sends you money by mistake and begs you to send it back. They paid using a stolen credit card, a hijacked account, or a bad check. When you send money back, that comes out of your real bank balance. Days later the app or bank takes back the stolen payment, and you lose the money you sent. Never send it back yourself. Tell them to ask the app or bank to reverse it."
 
-### Slide 29: Backup 8 of 9 (Scam #08): Fake renewal invoice email
+### Slide 28: Backup 8 of 9 (Scam #08): Fake renewal invoice email
 
 **Visual:** Split backup card paired with fake email invoice card (`Order Confirmed: $499.99`, fictional cancel line `800-555-0184`).
 
@@ -689,7 +671,7 @@ The 30-slide, 16:9 widescreen deck actually used for the talk:
 
 > Say: "Many retirees get emails claiming a four-hundred-ninety-nine-dollar computer plan or PayPal order just charged their account, with a phone number to cancel. No money was actually taken. That phone number goes straight to scammers who try to connect to your computer, or pretend they accidentally refunded you too much and tell you to buy gift cards to pay back the difference. Delete the email and check your real bank statement."
 
-### Slide 30: Backup 9 of 9 (Scam #09): Fake prize or sweepstakes
+### Slide 29: Backup 9 of 9 (Scam #09): Fake prize or sweepstakes
 
 **Visual:** Split backup card paired with fake `* CONGRATULATIONS! * YOU WON $250,000!` notice demanding an upfront `$500` fee.
 
