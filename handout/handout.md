@@ -1,75 +1,66 @@
 # Handout: Stay safe from scams
 
-The text of the two-sided, large-print handout in [scam-safety-handout.pdf](scam-safety-handout.pdf) (US Letter). Print one per person, two-sided. Everyone fills in the three blank lines during the talk and keeps the sheet by their phone.
-
-The PDF has no editable source file in this repository yet. To change the wording, edit this file and rebuild the sheet in any word processor, keeping the type large (at least 14 point body text) and the same order.
+The exact text of the two-sided, large-print black-and-white handout in [scam-safety-handout.pdf](scam-safety-handout.pdf) (US Letter). The editable HTML/CSS source is [scam-safety-handout.html](scam-safety-handout.html) (open it in a browser and print/save to PDF as US Letter with headers and footers turned off). Print one copy per person, two-sided. Everyone fills in the two blank lines on Side 1 during the talk and keeps the sheet by their phone.
 
 ---
 
-## Side 1
+## Side 1 (FRONT)
 
 **Stay safe from scams**
 Keep this sheet by your phone.
 
-### Every time someone calls, texts, or emails you
+### Three rules for every day
 
-1. Never tell anyone a password, or a code that came by text message.
-2. If they ask for money or information: hang up. Don't click anything. Call the number on the back of your bank card.
+1. Don't answer numbers you don't know. Let them go to voicemail. Never engage with scammers.
+2. Never tell anyone a password, or a code sent by text message.
+3. If you didn't start the call and they ask for money or info: hang up. Call the back of your bank card, or go in person.
 
-### It's a scam if they:
+### Warning signs of a scam
 
-- [ ] say you must act right now
-- [ ] ask for a code, a password, or money
-- [ ] want gift cards, a wire transfer, crypto, or cash
-- [ ] say not to tell anyone
-- [ ] ask to get into your computer
+- **Fake voice, photo, or video:** Ask for your family's secret word. Hang up. Call them back on the number you already have.
+- **Fake Caller ID:** Even your real bank's name or a local phone number can be faked.
+- **Links, pop-ups & computers:** Don't tap links in texts or emails. Don't call pop-up numbers or let callers into your computer.
+- **Scam payments & pressure:** Never pay with gift cards, crypto ATMs, wires, gold bars, or cash to a courier. Real help never rushes you or asks for a secret.
 
-> **A voice, a photo, or a video can be fake.**
-> A computer can make a call sound just like your grandchild or your bank. The name on caller ID can be fake too. Ask for your family's secret word. Then hang up and call them back on the number you already have.
+### Fill in these two lines today
 
-My bank's phone number: ______________________
-It's on the back of my bank card.
+1. **My person to call** *(family or trusted friend)*:
+   __________________________________________________
+2. **Our family secret word:**
+   __________________________________________________
 
-Before I send money or give out information, I call:
-Name: ____________________ Phone: ____________________
+### If you think you were tricked: act today.
 
-My family's secret word: ______________________
-Anyone who calls saying they're family must say it.
+Hang up. Call your bank (or go in person). Call your person above. Call the Elder Fraud Hotline for free step-by-step help:
 
-*Side 1 of 2. Numbers checked with official sources, November 2026.*
+- **833-372-8311** (Weekdays, 7 a.m. to 3 p.m. Pacific.)
+- **You are not in trouble.**
 
 ---
 
-## Side 2
+## Side 2 (BACK)
 
-### If you think you were tricked
+**Your setup checklist**
+All 6 steps are free. Check each box when done.
 
-1. Hang up. Don't send anything more.
-2. Call your bank on the number on the back of your card. Say: "I've been scammed."
-3. Call the person you wrote on the front of this sheet.
-4. Call the Elder Fraud Hotline: 833-372-8311. They help with the rest.
-
-You are not in trouble. Calling today can sometimes stop the money.
-
-### Who to call
-
-| When | Who | Number |
-| --- | --- | --- |
-| Not sure what to do? Call this first. | Elder Fraud Hotline. Weekdays, 7 to 3. | 833-372-8311 |
-| You want to talk it over | AARP Fraud Watch. Weekdays. | 877-908-3360 |
-| Report a scam | Federal Trade Commission. If it happened online, the FBI: ic3.gov | 877-382-4357 |
-| You're in danger | | 911 |
-
-Hotline hours are Pacific time. If you give the talk in another time zone, change them.
-
-### Set up once
-
-A family member or helper can do these with you.
-
-- [ ] Turn on automatic updates on your phone, tablet, and computer.
-- [ ] Give your email and your bank each their own password. Write them in a notebook that stays at home.
-- [ ] Turn on two-step sign-in for your email and your bank.
-- [ ] Call your cell phone company. Ask them to turn on number lock and set a PIN.
-- [ ] Freeze your credit for free: Equifax 888-298-0045, Experian 888-397-3742, TransUnion 800-916-8800.
-
-*Side 2 of 2. Numbers checked with official sources, November 2026.*
+- [ ] **1. Turn on automatic updates (phone, tablet, computer).**
+  iPhone: **Settings > General > Software Update > Automatic Updates.** Others: search Settings for **"update."**
+- [ ] **2. Separate passwords for email and bank.**
+  Email matters most. Use 3 or 4 random words (plus a capital, number, or symbol) so it's easier to remember. Notebook at home or tell family in person or when you call. Never email or text passwords.
+  - [ ] Email password
+  - [ ] Bank password
+- [ ] **3. Two-step sign-in on main accounts.**
+  Other sites don't matter much. Never read codes to callers.
+  - [ ] Phone (Apple/Google)
+  - [ ] Bank
+  - [ ] Email (Gmail)
+  - [ ] Facebook
+- [ ] **4. Cell company: ask for number lock and a PIN.**
+  **Verizon:** Number Lock and SIM Protection. **T-Mobile:** SIM & Port Out Protection + PIN. **AT&T:** Wireless Account Lock.
+- [ ] **5. Freeze credit at all 3 bureaus** *(won't hurt cards or Medicare).*
+  - [ ] **Equifax:** `my.equifax.com` | **888-298-0045**
+  - [ ] **Experian:** `experian.com/freeze` | **888-397-3742**
+  - [ ] **TransUnion:** `transunion.com/credit-freeze` | **800-916-8800**
+- [ ] **6. Bank safety net** *(Trusted Contact cannot move money).*
+  - [ ] Alerts when money leaves
+  - [ ] Add Trusted Contact

@@ -1,351 +1,715 @@
-# Slides: the full spec
+# Slides: Stay safe from scams
 
-Every slide's words, picture and speaker notes, plus the design rules. The built deck is [deck.html](deck.html) (source in [src/](src/)). You can also hand this whole file to an AI slide tool, or to a person, to build the deck in Google Slides, PowerPoint or Keynote.
+The 30-slide, 16:9 widescreen deck actually used for the talk:
 
-## What to build and who it is for
+- **Open and edit (speaker notes included):** [scam-safety-slides.pptx](scam-safety-slides.pptx)
+- **Present or print without PowerPoint/Slides:** [scam-safety-slides.pdf](scam-safety-slides.pdf)
+- **Audience handout (same wording):** [scam-safety-handout.pdf](../handout/scam-safety-handout.pdf)
 
-Build a 10-slide deck, with speaker notes on every slide, for a one-hour scam safety talk at a retirement community. Everything you need is in this document. Do not add slides, rules, facts or phone numbers that are not here.
+## Deck structure
 
-**The audience**
+- **Slides 1 to 20 (30-minute talk + closing):** Title slide, Section 1 (6 most common scams and warning signs, Slides 2–9), Section 2 (3 rules for every day, Slides 10–11), Section 3 (6 free setup steps, Slides 12–18), Act Today summary (`833-372-8311`, Slide 19), and Thank You closing slide (Slide 20).
+- **Slides 21 to 30 (Q&A backup examples):** Quick-jump directory (Slide 21) plus one visual example slide for each of 9 common scams (Slides 22–30), including `Pig Butchering", fake tech support, bank spoofing, romance, package/toll links, copied-voice crisis, Venmo/Zelle "send it back", fake `$499` renewal invoices, and fake sweepstakes.
 
-- 20 to 40 older residents of a retirement community. Some family members may come too.
-- Most are not comfortable with technology. Some are in the early stages of dementia or memory loss.
-- They will read the slides from chairs across a room, on a projector screen. Many have weak eyesight.
-- Every person takes home a printed two-sided handout. The slides must use the same words as the handout, so people recognize them later.
+## Design & wording rules kept in this deck
 
-**The presenter**
+- **Large print & high contrast:** Atkinson Hyperlegible throughout, navy `#142347`, cream `#FAF7F0`, pale blue `#E9EFF7`, crimson `#961E23`, and muted gold `#D4A559` accents.
+- **Plain words over technical jargon:** Say `two-step sign-in` (not `2FA`/`MFA`), `code sent by text message` (not `OTP`), `number lock` (not `SIM swap`), `a computer made this` (not `deepfake`/`voice clone`), and avoid blaming tone.
+- **Safe fictional examples only:** All phone numbers (`800-555-0199`, `800-555-0184`, `555-0142`), text codes (`482913`), and links (`parcel-help.top/u8k2`, `toll-pay.example/9x`) shown in mockups are fictional.
+- **Presenter media placeholders:** Slides 7, 8, and 9 contain empty dashed placeholders for each presenter to insert their own computer-made photo, video, and audio voice clip. None is stored in this repository.
 
-- One person, presenting alone, with no helpers.
-- The presenter shows the slides on a projector. In the second half they also show their own phone on the projector.
+---
 
-**The hour**
+## Slide-by-slide words, layout, and speaker notes
 
-- First 30 minutes: these 10 slides.
-- Second 30 minutes: 15 minutes of questions, 10 minutes of settings shown live on the presenter's phone, 5 minutes for everyone to fill in the three blank lines on their handout. Slide 10 stays on screen during this half.
+### Slide 1: Welcome
 
-**The goal**
+**Visual:** Midnight navy wave backdrop; gold top rule; left-aligned cream title, three bullet lines, and `[Presenter name]`; `[Date]` top right.
 
-Each person leaves able to do two things every time someone calls, texts or emails them:
+**On screen:**
 
-1. Never tell anyone a password, or a code that came by text message.
-2. If they ask for money or information: hang up, and call the number on the back of your bank card.
+- [Date]
+- Staying safe from scams and hackers
+- What scams look like 3 daily rules 6 things to set up once.
+- [Presenter name]
 
-They also leave knowing four things to set up once, with a family member's help if needed: automatic updates, their own passwords for email and bank, two-step sign-in, and a lock on their phone number.
+**Speaker notes:**
 
-**Tone**
+> Say: "I'm [Presenter name]. Today has three clear parts: first, scams to watch out for; second, three daily rules to follow every time; and third, six free things to set up once. Everything is on the sheet you take home."
 
-Warm and calm. Never make anyone feel foolish, old or at fault. Anyone can be tricked. The two every-time rules are said at least three times during the talk.
+### Slide 2: Section 1 of 3: Scams to watch out for
 
-## Design rules: print size, contrast, plain words
+**Visual:** Dark navy panel with gold left accent bar on wave backdrop.
 
-The slides must be readable from the back of a room by someone with weak eyes and an unsteady memory. Large type and few words come before looks.
+**On screen:**
 
-**Text size and layout**
+- 2 / 20
+- SECTION 1 OF 3
+- Scams to watch out for.
+- The 6 most common scams, and the warning signs that give them away.
 
-- Slide size 16:9.
-- Main line on each slide: at least 60 points. Supporting lines: at least 40 points. Nothing on any slide smaller than 32 points, including labels and captions.
-- At most about 25 words on a slide, not counting the small label at the top. One idea per slide.
-- Left-aligned text, generous spacing, nothing crowded at the edges.
-- One clear sans-serif font made for low vision, such as Atkinson Hyperlegible, or a plain font like Verdana or Arial if that one is not available. Bold for emphasis; no italics, no all-caps sentences.
+**Speaker notes:**
 
-**Colour and contrast**
+> Say: "Section 1 is about scams to watch out for. Once you know the six most common tricks and a few clear warning signs, they stop working on you."
 
-- Dark text on a light background, or light text on a dark background, at a contrast ratio of at least 7 to 1.
-- Match the handout's colours: navy for headings and the title slide, a pale blue for boxes, and a deep red only for warnings and for the phone number on slide 10. A suggested set: navy #1B2E5A, cream #FAF7F0, pale blue #E9EFF7, red #A6262B.
-- Never use colour alone to carry meaning. A warning also says so in words.
+### Slide 3: The 6 most common scams
 
-**Words**
+**Visual:** Two-column ordered list (`01` to `06`) of top scams from FBI and FTC data on cream background.
 
-- Plain, literal words. No metaphors, idioms, jokes, puns or clever headlines.
-- No technical terms the audience would not use. Say "two-step sign-in", not "2FA" or "MFA". Say "code that came by text message", not "OTP".
-- Short sentences that each make sense alone.
-- No em dashes or en dashes anywhere. Use a full stop, a comma or a colon instead.
-- Use the on-slide words in this document exactly. Do not reword them.
+**On screen:**
 
-**Pictures**
+- 3 / 20
+- SECTION 1  |  FBI & FTC DATA
+- The 6 most common scams:
+- 01
+- Fake investments
+- 02
+- Fake tech support
+- Promises of fast, safe money
+- Fake virus pop-ups or calls
+- 03
+- Government or bank
+- 04
+- Fake online romance
+- Fake Social Security or bank
+- Asking for money after weeks
+- 05
+- Fake delivery texts
+- 06
+- Fake family crisis
+- Urgent texts with a link
+- A copied voice or fake photo
 
-- Only the simple drawings described for each slide: a plain phone with a text message on it, the back of a bank card, two boxes with an arrow. Flat shapes, thick outlines, large labels.
-- No stock photos of people, no hackers in hoodies, no padlocks or shields, no clip art, no decorative icons, no logos of real companies.
-- No animations, slide transitions or moving parts.
+**Speaker notes:**
 
-**Every slide**
+> Say: "Here are the six most common scams targeting older adults, in order from the FBI and FTC. Number one is fake investments. Number two is fake tech support. Number three is fake calls from your bank, Social Security, or Medicare. Number four is fake online romance. Number five is fake delivery or prize texts. Number six is fake family emergencies."
 
-- A slide number in the corner, at least 32 points, so the presenter can say "slide 5".
-- A small label at the top where this document gives one (for example "Set up once: step 1 of 4"), so people know where they are.
+### Slide 4: If they ask you to pay this way, hang up
 
-## The 10 slides in full
+**Visual:** Split layout: crimson left warning column paired with four payment methods never used by real banks or government offices (`Gift cards`, `Bitcoin or crypto ATMs`, `Wires or gold bars`, `Cash to a courier`).
 
-The 10 slides run 30 minutes in total. For each slide: put the on-screen words on the slide exactly as written, draw only the picture described, and put the speaker notes (what the presenter says, does and asks) in the slide's notes field.
+**On screen:**
 
-| Slide | Title | Minutes |
-| --- | --- | --- |
-| 1 | Welcome | 1 |
-| 2 | Your email matters most | 2 |
-| 3 | Turn on automatic updates | 3 |
-| 4 | Passwords | 3 |
-| 5 | Two-step sign-in | 4 |
-| 6 | Lock your phone number | 2 |
-| 7 | Hang up and call your bank | 4 |
-| 8 | A voice, a photo or a video can be fake | 6 |
-| 9 | Don't click links | 2.5 |
-| 10 | If it happened | 2.5 |
+- 4 / 20
+- SECTION 1: PAYMENTS
+- 01
+- Gift cards
+- If they ask you to pay this way, hang up.
+- Apple, Target, or store cards
+- 02
+- Bitcoin or crypto ATMs
+- Cash machines at stores
+- 03
+- Wires or gold bars
+- No real bank, government office, or police department ever asks for these.
+- Once sent, the money is gone
+- 04
+- Cash to a courier
+- Someone sent to your door
 
-### Slide 1: Welcome (1 minute)
+**Speaker notes:**
 
-**On screen**
+> Say: "No real bank, police department, Medicare, or Social Security office ever asks you to pay with gift cards, a Bitcoin or crypto machine at a store, a wire transfer, gold bars, or cash handed to a courier at your door. The moment someone mentions one of these, hang up."
 
-- Title: "Staying safe from scams on the phone and computer."
-- Second line: "A few things to set up once. Two things to do every time."
+### Slide 5: Urgency and secrecy
 
-**Picture:** none. Navy background, large cream text.
+**Visual:** Two side-by-side pale blue cards (`URGENCY` and `SECRECY`) above a full-width navy action bar.
 
-**Speaker notes**
+**On screen:**
 
-- Say: "I'm [your name], [one line about who you are]. Criminals try two things: getting into your accounts, and getting you to send money. Today you'll learn a few things to set up once, and two things to do every time. Everything is on the sheet you take home."
+- 5 / 20
+- SECTION 1  |  WARNING SIGNS
+- Real help never rushes you or asks for a secret.
+- URGENCY
+- SECRECY
+- "Act in 10 minutes or you will be arrested."
+- "Don't tell your family or your bank."
+- Scammers create panic so you stop thinking.
+- Real banks and police never ask you to hide.
+- Pause. Hang up. Talk to someone you trust.
 
-### Slide 2: Your email matters most (2 minutes)
+**Speaker notes:**
 
-**On screen**
+> Say: "Scammers almost always use urgency and secrecy together. Real help never rushes you and never asks for a secret. Pause, hang up, and talk to someone you trust."
 
-- Title: "Your email can reset all your other passwords."
-- Bottom line: "That's why your email password matters most."
+### Slide 6: Don't click links or call pop-up numbers
 
-**Picture:** two large boxes side by side. Left box says "Your email". Right box says "Your bank". A thick arrow from left to right, labelled "opens".
+**Visual:** Split layout: warning rules on cream left; dark navy right panel with smartphone mockup showing fictional package text (`parcel-help.top/u8k2`).
 
-**Speaker notes**
+**On screen:**
 
-- Say: "When you forget a password, the reset link goes to your email. So a criminal who gets into your email can get into your bank. That's why your email password matters most."
+- 6 / 20
+- SECTION 1  |  TEXTS & POP-UPS
+- Don't click links in texts or emails.
+- Text Message
+- UNKNOWN SENDER
+- Your package is on hold. Tap here to update your address: parcel-help.top/u8k2
+- Don't call numbers in pop-up warnings. Turn your computer off and on again.
+- Never let a caller control your computer.
+- A fake text. Don't tap it. Delete it.
 
-### Slide 3: Turn on automatic updates (3 minutes)
+**Speaker notes:**
 
-**Label at top:** "Set up once: step 1 of 4"
+> Say: "Texts about a package or toll want you to tap a link. Don't tap it. Delete the text. If a computer warning says you have a virus and to call a number, don't call. Turn your computer off and on again. Never let a caller control your computer."
 
-**On screen**
+### Slide 7: Fake photo example
 
-- Title: "Turn on automatic updates."
-- Line: "Say yes when your phone asks to update."
-- Box: "On an iPhone: Settings › General › Software Update › Automatic Updates"
+**Visual:** Split layout: warning text and secret-word callout on cream left; dashed red placeholder box (`FAKE PHOTO EXAMPLE`) on right for presenter's own computer-made photo.
 
-**Picture:** none beyond the box above. Show the path as four large steps in a row, each in its own rounded box, with a › between them.
+**On screen:**
 
-**Speaker notes**
+- 7 / 20
+- SECTION 1  |  REAL EXAMPLE
+- A photo or a video can be fake.
+- FAKE PHOTO EXAMPLE
+- Insert a computer-made photo of yourself here.
+- A computer made this photo from one public picture of me online.
+- [Made from one public photo online]
+- Ask for your family's secret word. Hang up. Call them back.
+- Not real. Made by a computer.
 
-- Say: "Updates fix weaknesses that criminals already know how to use. Turn on automatic updates once, and your phone does the rest, usually overnight while it charges. If your phone asks to update, say yes. Only update from Settings, never from a message on a website. If a device is too old to get updates, it's time to replace it."
-- Show: point to the iPhone path. For other phones, tablets and computers: "Open Settings and search for the word update."
+**Speaker notes:**
 
-### Slide 4: Passwords (3 minutes)
+> Say: "Look closely at this picture. It looks real, down to the lighting and shadows. It is not real. A computer made it from one public picture of me online. A scary photo or video does not prove anything. Ask for your family's secret word. Hang up and call them back on the number you already have."
 
-**Label at top:** "Set up once: step 2 of 4"
+### Slide 8: Fake video example
 
-**On screen**
+**Visual:** Split layout: warning text and secret-word callout on cream left; dashed red placeholder box (`FAKE VIDEO EXAMPLE`) on right for presenter's own computer-made video clip.
 
-- Title: "Email and bank: each its own password."
-- Line: "Write them in a notebook that stays at home."
-- Line in red: "Never tell a password to anyone who calls or emails you."
+**On screen:**
 
-**Picture:** optional simple drawing of a closed paper notebook. Do not show any example password on the slide.
+- 8 / 20
+- SECTION 1  |  REAL EXAMPLE
+- A video can be fake.
+- FAKE VIDEO EXAMPLE
+- Insert a computer-made video clip of yourself here.
+- A computer can turn one public photo into a realistic video.
+- [Each presenter makes their own short clip]
+- Ask for your family's secret word. Hang up. Call them back.
+- Not real. Made by a computer.
 
-**Speaker notes**
+**Speaker notes:**
 
-- Say: "Use a different password for your email and for your bank, and don't use them anywhere else. Three random words, like 'teapot river ladder,' are easy to remember and hard to guess. Writing them in a notebook that stays at home is fine. If your phone offers to remember passwords for you, that's fine too. Never tell a password to anyone who calls or emails you."
-- Note for the presenter: say the example password out loud only. It must not appear on screen.
+> Say: "Computers can also turn a single photo into a moving video. Each presenter should make their own short clip using their own likeness, or someone who gave permission, and say before and after playing it that a computer made it."
 
-### Slide 5: Two-step sign-in (4 minutes, with a short show of hands)
+### Slide 9: Fake hostage call and live audio demo
 
-**Label at top:** "Set up once: step 3 of 4"
+**Visual:** Dark navy overlay card describing fake kidnapping call script on left; dashed red placeholder box (`LIVE AUDIO DEMO`) on right for presenter's computer-made voice clip.
 
-**On screen**
+**On screen:**
 
-- Title: "Your phone gets a code. The code is only for you to type."
-- Bottom line in red: "If anyone asks you to read them a code, hang up."
+- 9 / 20
+- SECTION 1  |  FAKE HOSTAGE CALL
+- Fake kidnapping calls use a copied family voice.
+- LIVE AUDIO DEMO
+- Listen: a computer made this voice.
+- "Grandma, help me! They took me!"
+- A stranger claims they hold your grandchild hostage and demands ransom money right now.
+- [Voice demo clip from presenter goes here]
+- A computer only needs seconds of video online. Ask for your secret word. Hang up. Call them back.
 
-**Picture:** a simple phone outline. On its screen, one text message bubble that reads exactly:
+**Speaker notes:**
 
-> Your sign-in code is 482913. Do not share this code with anyone.
+> Say before: "Here is exactly how this scam works. Criminals find a few seconds of your child or grandchild speaking in a video posted online or a voicemail greeting. They call you and play a crying voice that sounds just like them screaming: Grandma, help me, they took me! Then a stranger gets on the phone, claims they have taken your grandchild hostage, tells you not to hang up or call anyone, and demands ransom money right away. I am going to play you a voice that a computer made."
+>
+> Demo: [Presenter adds what the clip says and whose voice with permission.] Say before and after playing it that a computer made it.
+>
+> Say after: "That was not a person. If you ever get a call like that, ask for your family's secret word. Then hang up immediately and call your child or grandchild back on the phone number you already have. Never pay a stranger on the phone."
 
-The code is made up. Do not use any real company's name or logo. Caption under the phone: "You type it. You never read it to anyone."
+### Slide 10: Section 2 of 3: Three rules for every day
 
-**Speaker notes**
+**Visual:** Dark navy section opener panel with gold left accent bar.
 
-- Say: "With two-step sign-in, after your password the site sends a code to your phone. A criminal with your password still can't get in without that code. Turn it on for your email first, then your bank. A family member or your bank can help. If anyone calls and asks you to read them a code, hang up. That person is trying to get into your account."
-- Show: point at the code. "You type this. You never read it to anyone."
-- Ask: "Who here has this turned on for their email?"
-- Say: "A family member can help you turn it on at home. It's on the back of your sheet."
+**On screen:**
 
-### Slide 6: Lock your phone number (2 minutes)
+- 10 / 20
+- SECTION 2 OF 3
+- Three rules for every day.
+- Keep these on the front of your sheet. Use them on every call, text, or email.
 
-**Label at top:** "Set up once: step 4 of 4"
+**Speaker notes:**
 
-**On screen**
+> Say: "Now Section 2: three simple rules for every day. They sit right at the top of the front of your sheet."
 
-- Title: "Call your cell phone company. Ask for number lock and a PIN."
-- A three-row table:
+### Slide 11: Three rules to use every time
 
-| Company | What to ask for |
-| --- | --- |
-| Verizon | Number Lock and SIM Protection |
-| T-Mobile | SIM Protection, Port Out Protection and an account PIN |
-| AT&T | Wireless Account Lock |
+**Visual:** Two numbered cards on cream (`01` Don't answer unknown numbers / never engage, `02` Never share passwords or codes) plus crimson `03` bottom callout band (hang up, call back of bank card or go in person).
 
-- Line under the table: "All are free."
+**On screen:**
 
-**Picture:** none. Company names as plain text, no logos.
+- SECTION 2  |  THREE DAILY RULES
+- 11 / 20
+- Three rules to use every time:
+- 01
+- Don't answer numbers you don't know. Let them go to voicemail. Never engage with scammers.
+- 02
+- Never tell anyone a password, or a code that came by text message.
+- 03
+- If you didn't start the call and they ask for money or info: hang up. Call the back of your bank card, or go in person.
 
-**Speaker notes**
+**Speaker notes:**
 
-- Say: "Criminals can call your cell phone company, pretend to be you, and move your phone number to their phone. Then your codes go to them. Every big cell phone company has a free lock that stops this. Call them or go to the store, and ask them to turn on number lock and set an account PIN. If your phone suddenly has no service and you didn't change anything, call your cell phone company from another phone right away."
+> Say: "Rule 1 is non-initiation: do not answer the phone for numbers you do not know. Let unknown callers go to voicemail, and never argue or engage with scammers. Rule 2: never tell anyone a password or a code that came by text message. Rule 3: if you did not start the call and they ask for money or information, hang up and call the back of your bank card, or go to your bank in person."
 
-### Slide 7: Hang up and call your bank (4 minutes, with a role-play)
+### Slide 12: Section 3 of 3: Six things to set up once
 
-**Label at top:** "Every time someone calls, texts or emails you"
+**Visual:** Dark navy section opener panel with gold left accent bar.
 
-**On screen**
+**On screen:**
 
-- Title: "Hang up. Call the number on the back of your bank card."
+- 13 / 20
+- SECTION 3 OF 3
+- Six things to set up once.
+- All 6 steps are free. Do these once, with family if you like.
 
-**Picture:** the back of a plain, unbranded bank card: magnetic stripe at top, a signature strip, and a highlighted area with a phone number shape and the label "The phone number is here". Caption: "The back of your bank card". No real bank's name or number.
+**Speaker notes:**
 
-**Speaker notes**
+> Say: "Now Section 3: six things to set up once. All six steps are completely free. You can turn these on with a family member after today, and they are on the back of your sheet in order from 1 to 6."
 
-- Do: invite a volunteer up with a pretend phone. The presenter plays the caller and says: "This is the fraud department at your bank. Someone is using your card. I'm sending you a code; read it back to me."
-- Do: coach the volunteer to say "I'll call my bank," hang up, and pick up their bank card. Lead applause. If the group is small, do it once more with a second volunteer.
-- Say: "The name on caller ID can be fake. The same call comes as 'Social Security,' 'Medicare' or 'Microsoft.' Every time, do the same thing: hang up, then call the number on the back of your bank card. No real bank or government office asks you to pay with gift cards, a wire transfer, crypto or cash handed to someone."
+### Slide 13: Step 1 of 6: Turn on automatic updates
 
-### Slide 8: A voice, a photo or a video can be fake (6 minutes, with a live audio demo)
+**Visual:** Cream layout with four rounded step pills (`Settings > General > Software Update > Automatic Updates`) and footer note for other phones, tablets, and computers.
 
-**On screen**
+**On screen:**
 
-- Title: "A voice, a photo or a video can be fake."
-- Line: "A voice, a photo or a video can be made by a computer."
-- Line: "Hang up. Call them back on the number you already have."
+- 14 / 20
+- SECTION 3  |  STEP 1 OF 6
+- Turn on automatic updates.
+- Say yes when your phone or computer asks to update.
+- On an iPhone:
+- ›
+- ›
+- ›
+- Settings
+- General
+- Software Update
+- Automatic Updates
+- Other phones or computers: open Settings and search for "update."
 
-**Placeholder for the voice demo (important)**
+**Speaker notes:**
 
-The presenter plays an audio clip of a voice that a computer made. **Each presenter makes their own clip and adds it themselves.** Do not create, describe, script or pick any audio, voice or person for it. Instead:
+> Say: "Now turn to the checklist on the back of your sheet. Step 1: automatic updates fix weaknesses criminals know how to use. On an iPhone, go to Settings, General, Software Update, Automatic Updates. On any other device, open Settings and search for update. Never update from a pop-up on a website."
 
-- Put a large box with a dashed red border on the slide, about one third of the slide.
-- Inside the box, large text: "Listen: a computer made this voice."
-- Under it, smaller text: "\[Your voice demo clip goes here\]"
-- Leave the box empty of any other content, so the presenter can drop in the audio file or a play button later without moving anything else.
+### Slide 14: Step 2 of 6: Separate email and bank passwords
 
-**Speaker notes**
+**Visual:** Split layout: password rules and home notebook reminder on cream left; illustrated closed navy notebook on right with dark navy/gold bottom tip box (`Use 3 or 4 random words, plus a capital, number, or symbol.`).
 
-- Say before (about 1 minute): "Computers can now copy a real person's voice. They only need a short recording of that person talking, like a video posted online. They can also make photos and videos of real people doing things they never did. I'm going to play you a voice that a computer made."
-- Demo (about 3 minutes): \[The presenter adds what the clip is: whose voice, what it says, how long it runs.\] Use your own voice, or the voice of someone who said yes. Never a resident's family member. Say before and after playing it that a computer made it.
-- Say after (about 2 minutes): "That was not a person. A computer made it. So if a call sounds just like your grandchild, your child or your bank, the voice does not prove who it is. A photo or a video does not prove it either. Do two things. Ask for your family's secret word. Then hang up and call them on the number you already have. If it really was them, they will understand."
-- Then say: "Pick a family secret word with your family this week and write it on your sheet. If a caller says they're family, they must say it."
+**On screen:**
 
-### Slide 9: Don't click links (2.5 minutes)
+- 15 / 20
+- SECTION 3  |  STEP 2 OF 6
+- Email and bank: each its own password.
+- Your email can reset all your other passwords, so it matters most.
+- Write them in a notebook at home, or tell trusted family in person or when you call them.
+- Never email or text a password. Never tell one to anyone who calls you.
+- EASIER TO REMEMBER
+- Use 3 or 4 random words, plus a capital, number, or symbol.
 
-**On screen**
+**Speaker notes:**
 
-- Title: "Don't click links in texts or emails."
-- Line: "Don't call numbers in pop-up warnings."
+> Say: "Step 2: your email can reset every other password, including your bank. Give your email and your bank each their own separate password. Using three or four random words, plus a capital letter, a number, and punctuation when a site asks, is strong and much easier to remember than random jumbled letters. For example, something like Teapot-River-Ladder7! Writing them in a notebook at home is fine, and sharing them with a trusted child or family member in person, or by calling them yourself on the phone, is fine too. Just never send a password digitally by email or text message, and never tell one to anyone who calls you."
 
-**Picture:** a simple phone outline with one text message bubble that reads exactly:
+### Slide 15: Step 3 of 6: Turn on two-step sign-in
 
-> Your package is on hold. Tap here to update your address: parcel-help.top/u8k2
+**Visual:** Split layout: two-step sign-in rules (`Focus on: your phone, bank, email (like Gmail), and Facebook.`) on cream left; smartphone mockup on right showing fictional code `482913`.
 
-The link is made up on purpose. Do not make it a working link and do not use a real company's name. Caption under the phone, in red: "A fake text. Don't tap it. Delete it."
+**On screen:**
 
-**Speaker notes**
+- 16 / 20
+- SECTION 3  |  STEP 3 OF 6
+- Turn on two-step sign-in.
+- Text Message
+- Your sign-in code is 482913. Do not share this code with anyone.
+- Focus on: your phone, bank, email (like Gmail), and Facebook.
+- Only accounts used to sign in or protect money. Other sites do not matter much.
+- If anyone asks you to read them a code, hang up.
+- You type it. You never read it to anyone.
 
-- Say: "Texts about a package or a toll want you to tap a link. Don't tap it. If a message on your computer says you have a virus and to call a number, don't call. Turn the computer off and on again. Never let anyone who called you get into your computer."
-- Show: point at the text. "Don't tap this. Delete the text."
+**Speaker notes:**
 
-### Slide 10: If it happened (2.5 minutes, then stays up for the second half)
+> Say: "Step 3: don't worry about every minor website or store account. Turn on two-step sign-in specifically on the accounts that protect your money or let you sign in to other places: your phone (your Apple or Google account), your bank accounts, your email like Gmail, and social media like Facebook if you use it to sign in. After your password, the site sends a code to your phone. You type it. You never read it to anyone."
+>
+> Ask: "Who here has two-step sign-in turned on for Gmail or email?"
 
-**On screen**
+### Slide 16: Step 4 of 6: Cell company number lock and PIN
 
-- Title: "If you think you were tricked:"
-- Numbered list, one line each:
-  1. Hang up.
-  2. Call your bank.
-  3. Call your person.
-  4. Call 833-372-8311.
-- Under item 4, smaller: "Elder Fraud Hotline. Weekdays, 7 to 3."
-- Bottom line: "You are not in trouble."
-- The number 833-372-8311 in the largest type on the slide, in red.
+**Visual:** Cream top header over pale-blue carrier band with three white cards (`Verizon`, `T-Mobile`, `AT&T`) showing the exact free lock names.
 
-**Picture:** none.
+**On screen:**
 
-**Speaker notes**
+- 17 / 20
+- SECTION 3  |  STEP 4 OF 6
+- Ask your cell company for number lock and a PIN.
+- Stops someone from stealing your phone number. All are free.
 
-- Say: "If you think you were tricked, act today. Call your bank on the number on the back of your card. Call the person you wrote on your sheet. Then call the Elder Fraud Hotline; it's the first number on the back of your sheet, and they help with the rest. You are not in trouble. Put the sheet by your phone. Questions?"
-- Do: have the whole room say the two rules together: "Never tell anyone a password or a code. Hang up and call the number on the back of your bank card."
-- Then say: "Now we have time for your questions. Then I'll show you these settings on my phone."
-- Second half (no new slides; slide 10 stays up): 15 minutes of questions. 10 minutes showing on the presenter's phone: automatic updates in Settings, turning on two-step sign-in for an email account, the fake package text and how to delete it, and the computer voice again (saying again that a computer made it). 5 minutes for everyone to fill in the three lines on the front of their sheet. End with the two rules. Bring spare pens; residents do not need their phones.
+**Speaker notes:**
 
-## Phone numbers and wording that must match the handout
+> Say: "Step 4: ask your cell phone company for number lock and an account PIN so criminals cannot move your number to their phone. It is free at Verizon, T-Mobile, AT&T, as well as Consumer Cellular, Mint, Cricket, and TracFone. If your phone suddenly loses service when you changed nothing, call from another phone right away."
 
-Only one phone number appears on the slides: 833-372-8311, on slide 10. Copy it exactly. Do not add any other number, website or company name to the slides. The numbers below are for reference so the deck never contradicts the handout; They were checked with official sources in November 2026; check them again before your talk.
+### Slide 17: Step 5 of 6: Freeze your credit reports
 
-| Who | Number | Hours | On the slides? |
-| --- | --- | --- | --- |
-| Elder Fraud Hotline (National Elder Fraud Hotline) | 833-372-8311 | Weekdays, 7 a.m. to 3 p.m. Pacific | Yes, slide 10 |
-| AARP Fraud Watch | 877-908-3360 | Weekdays | No |
-| Federal Trade Commission (report a scam) | 877-382-4357 | Weekdays, 6 a.m. to 2 p.m. Pacific | No |
-| FBI, if it happened online | ic3.gov | Website | No |
-| Equifax credit freeze | 888-298-0045 |  | No |
-| Experian credit freeze | 888-397-3742 |  | No |
-| TransUnion credit freeze | 800-916-8800 |  | No |
-| In danger | 911 |  | No |
+**Visual:** Cream top header over pale-blue band with three white cards (`Equifax`, `Experian`, `TransUnion`) showing each official credit-freeze website URL and phone number.
 
-**Wording that must match the handout word for word**
+**On screen:**
 
-The handout is titled "Stay safe from scams" and is kept by the phone. Where a slide carries one of these ideas, use these words:
+- 18 / 20
+- SECTION 3  |  STEP 5 OF 6
+- Freeze your credit reports.
+- Free by federal law. Stops criminals from opening new accounts in your name.
+- Equifax
+- Experian
+- TransUnion
+- my.equifax.com
+- experian.com/freeze
+- transunion.com/credit-freeze
+- 888-298-0045
+- 888-397-3742
+- 800-916-8800
+- Does not affect current cards, Medicare, or Social Security.
 
-- "Never tell anyone a password, or a code that came by text message."
-- "If they ask for money or information: hang up. Don't click anything. Call the number on the back of your bank card."
-- "A voice, a photo, or a video can be fake."
-- "Ask for your family's secret word. Then hang up and call them back on the number you already have."
-- "Give your email and your bank each their own password. Write them in a notebook that stays at home."
-- "Turn on automatic updates on your phone, tablet, and computer."
-- "Turn on two-step sign-in for your email and your bank."
-- "Call your cell phone company. Ask them to turn on number lock and set a PIN."
-- "You are not in trouble."
-- If you think you were tricked: "Hang up. Don't send anything more. Call your bank on the number on the back of your card. Call the person you wrote on the front of this sheet. Call the Elder Fraud Hotline: 833-372-8311."
+**Speaker notes:**
 
-**Words to use, and words to avoid**
+> Say: "Step 5: freeze your credit reports at Equifax, Experian, and TransUnion. Federal law makes this free. Going to the websites shown on screen is free and much faster and easier than using the automated phone lines, and a family member can help you set up each login. It stops criminals from opening loans or cards in your name, and it does not affect your current cards, Medicare, or Social Security."
 
-| Use | Avoid |
-| --- | --- |
-| two-step sign-in | 2FA, MFA, two-factor authentication |
-| a code that came by text message | OTP, one-time passcode |
-| number lock | SIM swap, port-out fraud |
-| a computer made this voice | AI, deepfake, voice clone |
-| criminals | hackers, bad actors |
-| automatic updates | patches, firmware |
+### Slide 18: Step 6 of 6: Add a safety net at your bank
 
-The handout's three blank lines (bank's phone number, the person to call, the family secret word) are filled in by each resident during the talk; the slides do not show them.
+**Visual:** Split layout: three numbered steps (`01 Turn on account alerts`, `02 Add a Trusted Contact`, `03 Pause before big changes`) paired with plain explanation.
 
-## Output format, out of scope, acceptance criteria
+**On screen:**
 
-If you hand this spec to a slide tool: ask for one 16:9 deck of exactly 10 slides with speaker notes on every slide. A PowerPoint (.pptx) and a PDF copy are worth having too, since the room's computer may only open one of these.
+- 19 / 20
+- SECTION 3  |  STEP 6 OF 6
+- Add a safety net at your bank.
+- 01
+- Turn on account alerts
+- Ask your bank to text or email you whenever money leaves your account.
+- Name a Trusted Contact
+- 02
+- Your bank can call someone you trust if something looks wrong. They cannot touch your money.
 
-**Out of scope**
+**Speaker notes:**
 
-- The voice demo clip on slide 8. The presenter makes it and adds it themselves. Leave the dashed placeholder box in place.
-- The printed handout. It is already done.
-- New slides, extra tips, statistics, quotes, news stories or anything not written in this document.
-- Real company logos, real bank names, real phone numbers other than 833-372-8311, and working links.
-- Animations, transitions, sound effects, music and background images.
+> Say: "Step 6: ask your bank for alerts whenever money leaves your account, and ask to add a Trusted Contact whom the bank can call if something looks wrong. That person cannot touch your money."
 
-**Acceptance criteria**
+### Slide 19: Act today: If you think you were tricked
 
-1. Exactly 10 slides, in the order and with the titles listed in "The 10 slides in full".
-2. Every on-screen word matches this document exactly. Where the slide text and the handout wording differ slightly, use the slide text in "The 10 slides in full".
-3. No text on any slide is smaller than 32 points; each slide's main line is at least 60 points.
-4. Text contrast is at least 7 to 1 on every slide.
-5. No slide has more than about 25 words, not counting the label at the top and the slide number.
-6. No em dashes or en dashes anywhere, on slides or in notes.
-7. No metaphors, jokes, idioms or technical terms from the "Avoid" list.
-8. Slide 5 shows the made-up code text and slide 9 shows the made-up package text exactly as written, with no real company names and no working link.
-9. Slide 8 has the dashed red placeholder box with "Listen: a computer made this voice." and "\[Your voice demo clip goes here\]", and no audio, voice or script was invented for it.
-10. Slide 10 shows 833-372-8311 as the largest text on the slide, in red, and the number matches the handout.
-11. Every slide's speaker notes contain the "Say", "Do", "Show" and "Ask" lines given for it, word for word.
-12. Each slide has a visible slide number, and slides 3 to 7 carry their label at the top.
+**Visual:** Split layout: steps `1–3` (`Hang up.`, `Call or visit your bank.`, `Call the person on your sheet.`) on cream left; crimson right panel highlighting `STEP 4`, Elder Fraud Hotline `833-372-8311`, hours, and fill-in prompt.
 
-**How success is measured**
+**On screen:**
 
-The presenter can present the deck straight through in 30 minutes without editing any slide except dropping in their voice clip. In a test read from the back of a 40-seat room, every word on every slide is readable, and a resident can say the two every-time rules after seeing slides 5, 7 and 10.
+- 20 / 20
+- ACT TODAY
+- If you think you were tricked:
+- STEP 4
+- Call the Elder Fraud Hotline
+- 1
+- Hang up.
+- 833-372-8311
+- Call or visit your bank.
+- 2
+- Weekdays, 7 a.m. to 3 p.m. Pacific.
+- 3
+- Call the person on your sheet.
+- Now: fill in the 2 lines on the front of your sheet.
+- You are not in trouble.
+
+**Speaker notes:**
+
+> Say: "If you ever think you were tricked, act today. Hang up, call your bank on the back of your card or go to your bank in person, call your person on your sheet, and call the Elder Fraud Hotline at 833-372-8311. You are not in trouble. Put this sheet by your phone. Everything you need is right on it."
+>
+> Do: have the whole room say the three rules together.
+>
+> Second half: 15 minutes questions, 10 minutes live settings on my phone, 5 minutes to fill in the 2 lines on the front of your sheet while Slide 19 stays on screen.
+
+### Slide 20: Thank you / Closing
+
+**Visual:** Full-slide closing illustration ("Thank you / Operation Scam Stop"). Presenters who want Slide 19 ("Act today") to stay on screen during Q&A can leave Slide 19 up instead of advancing here.
+
+**On screen:** Full-slide illustration only.
+
+**Speaker notes:** *(Optional closing slide; leave Slide 19 up if you want the hotline number visible during Q&A.)*
+
+### Slide 21: Backup Directory: Examples of 9 common scams
+
+**Visual:** Dark navy 3x3 card directory mapping Scams `01` to `09` to Slides `22`–`30`.
+
+**On screen:**
+
+- Q&A REFERENCE  |  SCAM EXAMPLES
+- BACKUP SLIDES
+- Examples of 9 common scams:
+- 01
+- SLIDE 22
+- 02
+- SLIDE 23
+- 03
+- SLIDE 24
+- Fake investments
+- Fake tech support
+- Government or bank
+- Pig Butchering text
+- Virus pop-up & alarm
+- Fake Caller ID call
+- 04
+- SLIDE 25
+- 05
+- SLIDE 26
+- 06
+- SLIDE 27
+- Fake online romance
+- Fake delivery texts
+- Fake family crisis
+- Online friend wire
+- Package & toll links
+- Copied voice & cash
+- 07
+- SLIDE 28
+- 08
+- SLIDE 29
+- 09
+- SLIDE 30
+- "Send it back" pay
+- Fake renewal invoice
+- Fake prize or lottery
+- Accidental Venmo/check
+- "$499 charge" email
+- Pay fees to collect
+
+**Speaker notes:**
+
+> Backup directory for Q&A: jump straight to Slide 22 for Fake investments (Pig Butchering), Slide 23 for Fake tech support, Slide 24 for Government or bank calls, Slide 25 for Fake online romance, Slide 26 for Fake delivery or toll texts, Slide 27 for Fake family crisis, Slide 28 for Accidental Venmo/PayPal/check payments ('Send it back'), Slide 29 for Fake renewal invoice emails, or Slide 30 for Fake prize or sweepstakes.
+
+### Slide 22: Backup 1 of 9 (Scam #01): Fake investments ("Pig Butchering")
+
+**Visual:** Split backup card (`HOW IT STARTS`, `THE TRAP`, `WHAT TO DO`) paired with smartphone wrong-number chat and fake green profit screen (`Balance: $12,480`, cannot withdraw).
+
+**On screen:**
+
+- BACKUP 1 / 9
+- BACKUP EXAMPLE 1 OF 9  |  SCAM #01
+- Fake investments ("Pig Butchering")
+- Unknown Number
+- "Hi Sarah, still on for coffee at 3? Oops, wrong number! You seem kind."
+- HOW IT STARTS
+- A friendly "wrong number" text or online message builds trust over weeks.
+- WEEKS LATER
+- "I made $4,200 today on this gold app. Try $500!"
+- THE TRAP
+- They show a fake app with big profits. You cannot take money out without paying fees.
+- FAKE APP SCREEN
+- Balance: $12,480
+- Profit +240% (Cannot withdraw)
+- WHAT TO DO
+- Delete wrong-number texts. Never invest with someone you only met online.
+- FAKE PROFITS. DELETE WRONG-NUMBER TEXTS.
+
+**Speaker notes:**
+
+> Say: "People call this pig butchering because scammers spend weeks fattening up your trust with friendly messages before they try to take your savings. It starts with a polite wrong-number text. Later they show a fake app full of made-up profits. You can put money in, but when you try to take it out they demand tax or fee payments and keep everything. Delete wrong-number texts right away."
+
+### Slide 23: Backup 2 of 9 (Scam #02): Fake tech support pop-ups
+
+**Visual:** Split backup card paired with fake `! CRITICAL VIRUS ALERT !` browser pop-up showing fictional support number `800-555-0199`.
+
+**On screen:**
+
+- BACKUP 2 / 9
+- BACKUP EXAMPLE 2 OF 9  |  SCAM #02
+- Fake tech support pop-ups.
+- ! CRITICAL VIRUS ALERT !
+- YOUR COMPUTER IS LOCKED
+- HOW IT STARTS
+- A loud alarm or flashing box freezes your screen and tells you to call right away.
+- Bank info and passwords are at risk! Do not turn off your computer.
+- THE TRAP
+- CALL SUPPORT NOW: 800-555-0199
+- They ask to connect to your computer, then demand gift cards or access to your bank.
+- (Fake number. Loud alarm plays.)
+- WHAT TO DO
+- Never call the number. Turn your computer completely off and on again.
+- FAKE POP-UP. TURN COMPUTER OFF & ON.
+
+**Speaker notes:**
+
+> Say: "This is what fake tech support looks like on a computer or iPad. A website fills your screen with a fake virus warning and plays a loud alarm so you panic. No real computer company works this way. Never call that phone number and never let anyone connect to your computer. Hold the power button to turn the computer off and on again, and the warning disappears."
+
+### Slide 24: Backup 3 of 9 (Scam #03): Fake bank or government call
+
+**Visual:** Split backup card paired with dark incoming call mockup (`FIRST BANK FRAUD`, fictional `555-0142 | Local`), `CALLER ID CAN BE FAKED` badge, and `HANG UP` button.
+
+**On screen:**
+
+- BACKUP 3 / 9
+- BACKUP EXAMPLE 3 OF 9  |  SCAM #03
+- Fake bank or government call.
+- CALLER ID CAN BE FAKED
+- FIRST BANK FRAUD
+- HOW IT STARTS
+- 555-0142  |  Local
+- Caller ID looks like your bank, Medicare, or police. They sound urgent and official.
+- What they say:
+- "Your account is at risk. Move your money to a safe account now."
+- THE TRAP
+- They ask for a text code, or tell you to move money to a "safe" account.
+- HANG UP
+- WHAT TO DO
+- Hang up. Call the back of your bank card, or go to your bank in person.
+- HANG UP. CALL BACK OF CARD OR VISIT.
+
+**Speaker notes:**
+
+> Say: "Scammers can make your phone screen show your real bank name or a local number. That is called spoofing. If they claim your account is in danger and ask for a code or tell you to move money to protect it, it is always a scam. Hang up and call the phone number printed on the back of your bank card, or drive to your bank branch in person."
+
+### Slide 25: Backup 4 of 9 (Scam #04): Fake online romance
+
+**Visual:** Split backup card paired with smartphone chat mockup (`David M. | Overseas`, `NEVER MET IN PERSON`) escalating weeks later to an airport wire request.
+
+**On screen:**
+
+- BACKUP 4 / 9
+- BACKUP EXAMPLE 4 OF 9  |  SCAM #04
+- Fake online romance.
+- David M.  |  Overseas
+- NEVER MET IN PERSON
+- HOW IT STARTS
+- "Good morning! Talking to you makes my whole day."
+- Warm daily messages on Facebook or email. They always have an excuse not to meet.
+- WEEKS LATER
+- THE TRAP
+- "My bank card is frozen at the airport. Please wire $1,500 today. Don't tell anyone."
+- After weeks of kindness, a sudden crisis hits: travel, medical bills, or a frozen card.
+- WHAT TO DO
+- Never send money, gift cards, or crypto. Talk to your trusted person first.
+- NEVER SEND MONEY TO ONLINE CONTACTS.
+
+**Speaker notes:**
+
+> Say: "Romance scammers are patient. They write sweet messages every day for weeks or months, often claiming to work overseas or in the military so they cannot meet in person. Then a sudden emergency happens and they ask for money and secrecy. Never send money, gift cards, or crypto to someone you have never met in person, and talk it over with your family or trusted friend."
+
+### Slide 26: Backup 5 of 9 (Scam #05): Fake delivery or toll texts
+
+**Visual:** Split backup card paired with smartphone SMS mockup showing fictional package (`parcel-help.top/u8k2`) and unpaid toll (`toll-pay.example/9x`) links.
+
+**On screen:**
+
+- BACKUP 5 / 9
+- BACKUP EXAMPLE 5 OF 9  |  SCAM #05
+- Fake delivery or toll texts.
+- Text Messages
+- UNKNOWN SENDERS
+- HOW IT STARTS
+- Package on hold. Pay $2.99 redelivery fee: parcel-help.top/u8k2
+- A short text says a package is stuck or you owe a small unpaid highway toll.
+- THE TRAP
+- Unpaid toll ($4.50). Pay today or owe $50: toll-pay.example/9x
+- The link opens a fake site built to steal your credit card number and bank login.
+- WHAT TO DO
+- Never tap the link. Delete the text. Check orders only on the real store site.
+- FAKE LINKS. DON'T TAP. DELETE.
+
+**Speaker notes:**
+
+> Say: "Almost everyone gets these texts about a stuck package or a small unpaid toll. Notice the weird web address like parcel-help dot top or toll-pay dot example. They pick a tiny fee like two or four dollars so you will type your credit card number without thinking. Never tap links in unexpected texts. Just delete the message."
+
+### Slide 27: Backup 6 of 9 (Scam #06): Fake family emergency
+
+**Visual:** Split backup card paired with dark copied-voice call mockup (soundwave bars, grandchild plea, and `$5,000` cash bail-officer demand).
+
+**On screen:**
+
+- BACKUP 6 / 9
+- BACKUP EXAMPLE 6 OF 9  |  SCAM #06
+- Fake family emergency.
+- UNKNOWN NUMBER  |  COPIED VOICE
+- HOW IT STARTS
+- A panicked voice sounding like your grandchild claims a crash, arrest, or kidnapping.
+- "Grandma, I'm in jail! Don't tell Mom! Please help!"
+- THE TRAP
+- They beg you not to tell anyone and demand instant cash, wires, or gift cards.
+- "I'm the bail officer. A courier is coming for $5,000 cash."
+- WHAT TO DO
+- Ask for your family's secret word. Hang up. Call them on the number you have.
+- ASK SECRET WORD. HANG UP. CALL BACK.
+
+**Speaker notes:**
+
+> Say: "Here is how the fake family emergency call plays out. First you hear a panicked voice that sounds just like your grandchild or child begging you not to tell their parents. Then a second person gets on the phone pretending to be a lawyer or police officer demanding cash or wires right now. Ask for your family secret word. Even if they give an excuse, hang up and call your family member directly on the phone number you already saved."
+
+### Slide 28: Backup 7 of 9 (Scam #07): Accidental payment ("Send it back")
+
+**Visual:** Split backup card paired with smartphone payment-app mockup (`+$500.00 Received` from unknown sender asking to send it back).
+
+**On screen:**
+
+- BACKUP 7 / 9
+- BACKUP EXAMPLE 7 OF 9  |  SCAM #07
+- Accidental payment ("Send it back")
+- Payment App
+- STRANGER SENT MONEY
+- +$500.00 Received
+- HOW IT STARTS
+- A stranger sends you $500 on Venmo, PayPal, or Zelle, or sends a check for too much.
+- From: Alex R. (Unknown)
+- "Oops! Wrong person! Please send my $500 back right now!"
+- THE TRAP
+- The payment used a stolen card and bounces later. Money you send back is yours.
+- Stolen card payment reverses later.
+- WHAT TO DO
+- Never send money back yourself. Tell them to ask the app or bank to reverse it.
+- DON'T SEND IT BACK. LET THE APP REVERSE IT.
+
+**Speaker notes:**
+
+> Say: "Here is the Venmo, PayPal, Zelle, or check send-it-back trick. A stranger sends you money by mistake and begs you to send it back. They paid using a stolen credit card, a hijacked account, or a bad check. When you send money back, that comes out of your real bank balance. Days later the app or bank takes back the stolen payment, and you lose the money you sent. Never send it back yourself. Tell them to ask the app or bank to reverse it."
+
+### Slide 29: Backup 8 of 9 (Scam #08): Fake renewal invoice email
+
+**Visual:** Split backup card paired with fake email invoice card (`Order Confirmed: $499.99`, fictional cancel line `800-555-0184`).
+
+**On screen:**
+
+- BACKUP 8 / 9
+- BACKUP EXAMPLE 8 OF 9  |  SCAM #08
+- Fake renewal invoice email.
+- Email Inbox
+- FAKE INVOICE EMAIL
+- HOW IT STARTS
+- Order Confirmed: $499.99
+- An email says a $499 tech or store plan just renewed and gives a number to cancel.
+- Auto-charged to your account today.
+- THE TRAP
+- TO CANCEL, CALL NOW: 800-555-0184
+- When you call, they connect to your computer or claim they "over-refunded" you.
+- (No real charge on your bank.)
+- WHAT TO DO
+- Never call numbers in surprise emails. Check your real bank statement instead.
+- FAKE INVOICE. DELETE. CHECK YOUR BANK.
+
+**Speaker notes:**
+
+> Say: "Many retirees get emails claiming a four-hundred-ninety-nine-dollar computer plan or PayPal order just charged their account, with a phone number to cancel. No money was actually taken. That phone number goes straight to scammers who try to connect to your computer, or pretend they accidentally refunded you too much and tell you to buy gift cards to pay back the difference. Delete the email and check your real bank statement."
+
+### Slide 30: Backup 9 of 9 (Scam #09): Fake prize or sweepstakes
+
+**Visual:** Split backup card paired with fake `* CONGRATULATIONS! * YOU WON $250,000!` notice demanding an upfront `$500` fee.
+
+**On screen:**
+
+- BACKUP 9 / 9
+- BACKUP EXAMPLE 9 OF 9  |  SCAM #09
+- Fake prize or sweepstakes.
+- * CONGRATULATIONS! *
+- YOU WON $250,000!
+- HOW IT STARTS
+- A call, letter, or message says you won a huge sweepstakes or lottery prize.
+- Pay a $500 tax fee today by wire or gift card to claim your prize!
+- THE TRAP
+- They ask you to pay taxes, shipping, or a fee upfront by gift card, wire, or check.
+- (Fake prize. You never entered.)
+- WHAT TO DO
+- Real prizes never cost money upfront. Hang up and throw the letter away.
+- REAL PRIZES NEVER COST MONEY FIRST.
+
+**Speaker notes:**
+
+> Say: "FTC reports show sweepstakes scams heavily target older adults. A call, text, or fancy letter claims you won thousands of dollars, a car, or a lottery prize, then asks for a few hundred dollars upfront for taxes, shipping, or a handling fee. Real prizes and sweepstakes never make you pay money to collect winnings. Hang up and throw the letter away."

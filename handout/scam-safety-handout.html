@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stay safe from scams</title>
+<style>
+  @page {
+    size: letter;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #FFFFFF;
+    color: #000000;
+    font-family: "Atkinson Hyperlegible", "Verdana", "Arial", sans-serif;
+    font-size: 13pt;
+    line-height: 1.28;
+  }
+  .page {
+    width: 8.5in;
+    height: 11in;
+    padding: 0.30in 0.36in;
+    background: #FFFFFF;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    page-break-after: always;
+  }
+  .page:last-child {
+    page-break-after: auto;
+  }
+
+  /* Compact High-Contrast Black Header */
+  .banner {
+    background: #000000;
+    color: #FFFFFF;
+    padding: 10px 16px;
+    border-radius: 7px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+  }
+  .banner-title {
+    margin: 0;
+    font-size: 22pt;
+    font-weight: 700;
+    line-height: 1.08;
+    color: #FFFFFF;
+  }
+  .banner-sub {
+    margin: 3px 0 0 0;
+    font-size: 13pt;
+    font-weight: 400;
+    color: #FFFFFF;
+    line-height: 1.2;
+  }
+  .banner-side {
+    font-size: 13pt;
+    font-weight: 700;
+    color: #FFFFFF;
+    border: 1.5px solid #CCCCCC;
+    border-radius: 5px;
+    padding: 5px 10px;
+    white-space: nowrap;
+  }
+
+  .sec-head {
+    margin: 0 0 5px 0;
+    font-size: 16pt;
+    font-weight: 700;
+    color: #000000;
+    line-height: 1.15;
+  }
+
+  /* Page 1: Three Rules Box */
+  .rules-box {
+    background: #F2F2F2;
+    border: 2px solid #000000;
+    border-left: 7px solid #000000;
+    border-radius: 7px;
+    padding: 8px 14px;
+  }
+  .rules-list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 4px;
+  }
+  .rule-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+  }
+  .rule-num {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #000000;
+    color: #FFFFFF;
+    font-size: 13.5pt;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .rule-text {
+    font-size: 13.5pt;
+    font-weight: 700;
+    color: #000000;
+    line-height: 1.2;
+  }
+
+  /* Page 1: Warning Signs */
+  .flags-box {
+    border: 1.8px solid #000000;
+    border-radius: 7px;
+    padding: 10px 14px;
+    background: #FFFFFF;
+  }
+  .flag-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 4px;
+  }
+  .flag-row {
+    padding-top: 6px;
+    border-top: 1px solid #CCCCCC;
+    font-size: 13pt;
+    line-height: 1.26;
+    color: #111111;
+  }
+  .flag-row:first-child {
+    padding-top: 0;
+    border-top: none;
+  }
+  .flag-label {
+    font-weight: 700;
+    color: #000000;
+  }
+
+  /* Page 1: Two Fill-In Lines */
+  .fill-box {
+    background: #F7F7F7;
+    border: 2px solid #000000;
+    border-radius: 7px;
+    padding: 10px 14px 12px 14px;
+  }
+  .fill-row {
+    margin-top: 7px;
+  }
+  .fill-label {
+    font-size: 13.5pt;
+    font-weight: 700;
+    color: #000000;
+  }
+  .fill-hint {
+    font-size: 13pt;
+    font-weight: 400;
+    color: #222222;
+  }
+  .write-line {
+    height: 0.30in;
+    border-bottom: 2px solid #000000;
+    margin-top: 2px;
+  }
+
+  /* Page 1: Act Today Box */
+  .tricked-box {
+    background: #F2F2F2;
+    border: 2.5px solid #000000;
+    border-radius: 7px;
+    padding: 10px 14px;
+  }
+  .tricked-copy {
+    margin: 0 0 8px 0;
+    font-size: 13.5pt;
+    font-weight: 700;
+    color: #000000;
+    line-height: 1.25;
+  }
+  .tricked-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #FFFFFF;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    padding: 7px 12px;
+    gap: 10px;
+  }
+  .hotline-num {
+    font-size: 24pt;
+    font-weight: 700;
+    color: #000000;
+    line-height: 1.05;
+  }
+  .hotline-hours {
+    font-size: 12.5pt;
+    font-weight: 400;
+    color: #111111;
+    margin-top: 2px;
+  }
+  .no-trouble {
+    font-size: 15pt;
+    font-weight: 700;
+    color: #000000;
+    white-space: nowrap;
+  }
+
+  /* Page 2: Large Print Checklist */
+  .checklist-wrap {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0;
+    border: 2px solid #000000;
+    border-radius: 7px;
+    padding: 6px 16px;
+    background: #FFFFFF;
+  }
+  .check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    padding: 10px 0;
+    border-bottom: 1.2px solid #CCCCCC;
+  }
+  .check-item:last-child {
+    border-bottom: none;
+  }
+  .checkbox-main {
+    width: 22px;
+    height: 22px;
+    border: 2.5px solid #000000;
+    border-radius: 3px;
+    background: #FFFFFF;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .check-body {
+    flex: 1;
+  }
+  .check-title {
+    margin: 0 0 2px 0;
+    font-size: 15pt;
+    font-weight: 700;
+    color: #000000;
+    line-height: 1.18;
+  }
+  .check-desc {
+    margin: 0;
+    font-size: 13.5pt;
+    color: #111111;
+    line-height: 1.22;
+  }
+  .sub-checks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    margin-top: 4px;
+  }
+  .sub-check-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13.5pt;
+    font-weight: 700;
+    color: #000000;
+  }
+  .checkbox-sub {
+    width: 16px;
+    height: 16px;
+    border: 2px solid #000000;
+    border-radius: 2.5px;
+    background: #FFFFFF;
+    flex-shrink: 0;
+  }
+  .bureau-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 5px;
+  }
+  .bureau-pill {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    background: #F2F2F2;
+    border: 1.5px solid #000000;
+    border-radius: 5px;
+    padding: 4px 10px;
+    font-size: 13pt;
+    font-weight: 700;
+    color: #000000;
+    line-height: 1.18;
+  }
+  .bureau-left {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .bureau-url {
+    font-weight: 400;
+    color: #111111;
+  }
+  .bureau-num {
+    white-space: nowrap;
+    font-size: 13pt;
+    color: #000000;
+  }
+</style>
+</head>
+<body>
+
+  <!-- PAGE 1: FRONT -->
+  <div class="page">
+    <div class="banner">
+      <div>
+        <h1 class="banner-title">Stay safe from scams</h1>
+        <p class="banner-sub">Keep this sheet by your phone.</p>
+      </div>
+      <div class="banner-side">FRONT</div>
+    </div>
+
+    <div class="rules-box">
+      <h2 class="sec-head">Three rules for every day</h2>
+      <div class="rules-list">
+        <div class="rule-item">
+          <div class="rule-num">1</div>
+          <div class="rule-text">Don't answer numbers you don't know. Let them go to voicemail. Never engage with scammers.</div>
+        </div>
+        <div class="rule-item">
+          <div class="rule-num">2</div>
+          <div class="rule-text">Never tell anyone a password, or a code sent by text message.</div>
+        </div>
+        <div class="rule-item">
+          <div class="rule-num">3</div>
+          <div class="rule-text">If you didn't start the call and they ask for money or info: hang up. Call the back of your bank card, or go in person.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flags-box">
+      <h2 class="sec-head">Warning signs of a scam</h2>
+      <div class="flag-list">
+        <div class="flag-row">
+          <span class="flag-label">Fake voice, photo, or video:</span> Ask for your family's secret word. Hang up. Call them back on the number you already have.
+        </div>
+        <div class="flag-row">
+          <span class="flag-label">Fake Caller ID:</span> Even your real bank's name or a local phone number can be faked.
+        </div>
+        <div class="flag-row">
+          <span class="flag-label">Links, pop-ups &amp; computers:</span> Don't tap links in texts or emails. Don't call pop-up numbers or let callers into your computer.
+        </div>
+        <div class="flag-row">
+          <span class="flag-label">Scam payments &amp; pressure:</span> Never pay with gift cards, crypto ATMs, wires, gold bars, or cash to a courier. Real help never rushes you or asks for a secret.
+        </div>
+      </div>
+    </div>
+
+    <div class="fill-box">
+      <h2 class="sec-head">Fill in these two lines today</h2>
+      <div class="fill-row">
+        <div class="fill-label">1. My person to call <span class="fill-hint">(family or trusted friend):</span></div>
+        <div class="write-line"></div>
+      </div>
+      <div class="fill-row">
+        <div class="fill-label">2. Our family secret word:</div>
+        <div class="write-line"></div>
+      </div>
+    </div>
+
+    <div class="tricked-box">
+      <h2 class="sec-head">If you think you were tricked: act today.</h2>
+      <p class="tricked-copy">Hang up. Call your bank (or go in person). Call your person above. Call the Elder Fraud Hotline for free step-by-step help:</p>
+      <div class="tricked-bar">
+        <div>
+          <div class="hotline-num">833-372-8311</div>
+          <div class="hotline-hours">Weekdays, 7 a.m. to 3 p.m. Pacific.</div>
+        </div>
+        <div class="no-trouble">You are not in trouble.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 2: BACK -->
+  <div class="page">
+    <div class="banner">
+      <div>
+        <h1 class="banner-title">Your setup checklist</h1>
+        <p class="banner-sub">All 6 steps are free. Check each box when done.</p>
+      </div>
+      <div class="banner-side">BACK</div>
+    </div>
+
+    <div class="checklist-wrap">
+      <div class="check-item">
+        <div class="checkbox-main"></div>
+        <div class="check-body">
+          <div class="check-title">1. Turn on automatic updates (phone, tablet, computer).</div>
+          <p class="check-desc">iPhone: <strong>Settings &#8250; General &#8250; Software Update &#8250; Automatic Updates.</strong> Others: search Settings for <strong>"update."</strong></p>
+        </div>
+      </div>
+
+      <div class="check-item">
+        <div class="checkbox-main"></div>
+        <div class="check-body">
+          <div class="check-title">2. Separate passwords for email and bank.</div>
+          <p class="check-desc">Email matters most. Use 3 or 4 random words (plus a capital, number, or symbol) so it's easier to remember. Notebook at home or tell family in person or when you call. Never email or text passwords.</p>
+          <div class="sub-checks">
+            <div class="sub-check-item"><span class="checkbox-sub"></span> Email password</div>
+            <div class="sub-check-item"><span class="checkbox-sub"></span> Bank password</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="check-item">
+        <div class="checkbox-main"></div>
+        <div class="check-body">
+          <div class="check-title">3. Two-step sign-in on main accounts.</div>
+          <p class="check-desc">Other sites don't matter much. Never read codes to callers.</p>
+          <div class="sub-checks" style="gap: 4px 12px;">
+            <div class="sub-check-item"><span class="checkbox-sub"></span> Phone (Apple/Google)</div>
+            <div class="sub-check-item"><span class="checkbox-sub"></span> Bank</div>
+            <div class="sub-check-item"><span class="checkbox-sub"></span> Email (Gmail)</div>
+            <div class="sub-check-item"><span class="checkbox-sub"></span> Facebook</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="check-item">
+        <div class="checkbox-main"></div>
+        <div class="check-body">
+          <div class="check-title">4. Cell company: ask for number lock and a PIN.</div>
+          <p class="check-desc"><strong>Verizon:</strong> Number Lock and SIM Protection. <strong>T-Mobile:</strong> SIM &amp; Port Out Protection + PIN. <strong>AT&amp;T:</strong> Wireless Account Lock.</p>
+        </div>
+      </div>
+
+      <div class="check-item">
+        <div class="checkbox-main"></div>
+        <div class="check-body">
+          <div class="check-title">5. Freeze credit at all 3 bureaus <span style="font-weight:400; font-size:13.5pt;">(won't hurt cards or Medicare).</span></div>
+          <div class="bureau-grid">
+            <div class="bureau-pill"><span class="bureau-left"><span class="checkbox-sub"></span><span>Equifax: <span class="bureau-url">my.equifax.com</span></span></span><span class="bureau-num">888-298-0045</span></div>
+            <div class="bureau-pill"><span class="bureau-left"><span class="checkbox-sub"></span><span>Experian: <span class="bureau-url">experian.com/freeze</span></span></span><span class="bureau-num">888-397-3742</span></div>
+            <div class="bureau-pill"><span class="bureau-left"><span class="checkbox-sub"></span><span>TransUnion: <span class="bureau-url">transunion.com/credit-freeze</span></span></span><span class="bureau-num">800-916-8800</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="check-item">
+        <div class="checkbox-main"></div>
+        <div class="check-body">
+          <div class="check-title">6. Bank safety net <span style="font-weight:400; font-size:13.5pt;">(Trusted Contact cannot move money).</span></div>
+          <div class="sub-checks">
+            <div class="sub-check-item"><span class="checkbox-sub"></span> Alerts when money leaves</div>
+            <div class="sub-check-item"><span class="checkbox-sub"></span> Add Trusted Contact</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
