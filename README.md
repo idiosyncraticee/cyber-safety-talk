@@ -1,6 +1,6 @@
-# Staying safe from scams
+# Cyber safety talk: staying safe from hackers and scams
 
-A free, ready-to-give one-hour talk that helps older adults keep scammers out of their phone, email and bank accounts. It comes with 10 large-print slides with speaker notes, a two-sided handout to keep by the phone, a full talk plan and a short announcement.
+A free, ready-to-give one-hour talk that helps older adults keep criminals out of their phone, email and bank accounts. It covers both halves of the problem: getting hacked (someone gets into your accounts) and getting scammed (someone talks you into sending money or information). For the audience it is called "Staying safe from scams", since that is the word people already worry about. It comes with 10 large-print slides with speaker notes, a two-sided handout to keep by the phone, a full talk plan and a short announcement.
 
 It was written for, and given at, a retirement community. It works for any group that isn't comfortable with technology, including people in the early stages of memory loss and the family members who help them.
 
